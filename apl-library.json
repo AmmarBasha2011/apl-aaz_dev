@@ -1,0 +1,20 @@
+{
+  "name": "aaz_dev",
+  "package": "aaz-dev",
+  "version": "1.0.0",
+  "title": "مكتبة aaz_dev للغة APL",
+  "description": "مكتبة aaz_dev للغة APL. كلمات عربية للغة APL تلف حزمة aaz_dev.",
+  "entry": "aaz_dev_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aaz-dev"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aaz_dev"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aaz_dev"
+}
